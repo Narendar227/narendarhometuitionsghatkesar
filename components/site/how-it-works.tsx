@@ -1,12 +1,13 @@
-import { ClipboardList, PhoneCall, Rocket, UserCheck } from 'lucide-react'
+import { ClipboardList, Rocket, UserCheck } from 'lucide-react'
 import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
+import { WhatsAppIcon } from './whatsapp-icon'
 
 const STEPS = [
   {
-    icon: PhoneCall,
+    icon: WhatsAppIcon,
     title: 'Contact Us',
-    desc: 'Call or message us with your requirement and preferred timings.',
+    desc: 'Message us on WhatsApp with your requirement and preferred timings.',
   },
   {
     icon: ClipboardList,
